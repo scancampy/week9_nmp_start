@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/itemHome"
+        android:icon="@drawable/baseline_home_24"
+        android:title="Home"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/itemPlaylist"
+        android:icon="@drawable/baseline_library_music_24"
+        android:title="Playlist"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/itemPremium"
+        android:icon="@drawable/baseline_diamond_24"
+        android:title="Premium"
+        app:showAsAction="always" />
+</menu>
